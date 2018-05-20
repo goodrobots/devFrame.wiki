@@ -16,10 +16,10 @@
 
 (2) DevFrame Landing Gear<sup>3</sup> (Suggest printing spares) 
  
-_Print Settings_
-1. _2 Perimeters, 50% Infill_
-2. _2 Perimeters, Solid_
-3. _3 Perimeters, 50% Infill_
+_Suggested Print Settings_
+1. _0.3mm Layer Height, 2 Perimeters, 50% Infill_
+2. _0.3mm Layer Height, 2 Perimeters, Solid_
+3. _0.3mm Layer Height, 3 Perimeters, 50% Infill_
 
 ## Fasteners
 (16) #6 x 1in (25mm) | Box End Clamps
