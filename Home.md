@@ -21,6 +21,7 @@ Specifications
 
 ### Photos
 [D300 Build](https://photos.app.goo.gl/Uq3q56acf43H4wHH3)
+
 [D500 Build](https://photos.app.goo.gl/GkEavuWco08DeKXj1)
 
 
