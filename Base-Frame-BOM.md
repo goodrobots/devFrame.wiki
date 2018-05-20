@@ -40,5 +40,7 @@ _Print Settings_
 
 _Length of tube can vary depending on design intent.  Above figures are for standard stretch X configs._
 
-
+## Misc
+* Small zipties
+* Double sided tape
 
