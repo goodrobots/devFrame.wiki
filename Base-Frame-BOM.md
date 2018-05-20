@@ -2,19 +2,19 @@
 
 ## ABS Printed Parts
 
-(2) DevFrame Box End Clamp A Roll Cage <sup>1</sup>
+(2) DevFrame Box End Clamp A Roll Cage<sup>1</sup>
 
-(2) DevFrame Box End Clamp A <sup>1</sup>
+(2) DevFrame Box End Clamp A<sup>1</sup>
 
-(4) DevFrame Box End Clamp B <sup>1</sup>
+(4) DevFrame Box End Clamp B<sup>1</sup>
 
-(4) DevFrame Arm Tube Clamp <sup>3</sup>
+(4) DevFrame Arm Tube Clamp<sup>3</sup>
 
-(8) DevFrame Motor Mount Half (Plain or with Guards) <sup>2</sup>
+(8) DevFrame Motor Mount Half<sup>2</sup> (Plain or with Guards) 
 
-(6) DevFrame Cross Mount Wishbone (Total required depends on build) <sup>1</sup>
+(6) DevFrame Cross Mount Wishbone<sup>1</sup> (Total required depends on build)
 
-(2) DevFrame Landing Gear (Suggest printing spares) <sup>3</sup>
+(2) DevFrame Landing Gear<sup>3</sup> (Suggest printing spares) 
  
 _Print Settings_
 1. _2 Perimeters, 50% Infill_
