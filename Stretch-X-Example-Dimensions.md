@@ -2,9 +2,11 @@
 
 125mm Tubes
 
-308 Wheelbase
+**Wheelbase**
 
-Motor to Motor
+308mm 
+
+**Motor to Motor**
 
 213mm Front to Back
 
@@ -14,6 +16,10 @@ Motor to Motor
 
 180mm Tubes
 
-470 Wheelbase
+**Wheelbase**
 
-330 Square Motor to Motor
+470mm
+
+**Motor to Motor**
+
+330mm Square 
