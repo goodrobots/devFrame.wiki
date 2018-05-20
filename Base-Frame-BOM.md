@@ -14,7 +14,7 @@
 
 (6) DevFrame Cross Mount Wishbone<sup>1</sup> (Total required depends on build)
 
-(2) DevFrame Landing Gear<sup>3</sup> (Suggest printing spares) 
+(2) DevFrame Landing Gear<sup>2</sup> (Suggest printing spares) 
  
 _Suggested Print Settings_
 1. _0.3mm Layer Height, 2 Perimeters, 50% Infill_
