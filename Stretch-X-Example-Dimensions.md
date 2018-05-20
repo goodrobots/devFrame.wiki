@@ -23,3 +23,7 @@
 **Motor to Motor**
 
 330mm Square 
+
+**Frame Weight**
+
+238g
