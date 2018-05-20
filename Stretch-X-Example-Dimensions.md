@@ -1,4 +1,4 @@
-## D300 
+## D300 6in Props
 
 125mm Tubes
 
@@ -12,7 +12,7 @@
 
 222mm Side to Side
 
-## D500
+## D500 9in Props
 
 180mm Tubes
 
