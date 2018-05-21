@@ -8,4 +8,4 @@ Gauge | Millimeter
 #4 | 3
 #6 | 3.5
 
-Conversion from decimal to metric may not be exact.  Clearance and pilot holes in the DevFrame should allow for either imperial or metric screws.  Some drilling for clearance holes may be required.
+Conversion from Imperial decimal diameter to metric may not be exact.  Clearance and pilot holes in the DevFrame should allow for either Imperial or Metric screws.  Some drilling for clearance holes may be required.
