@@ -1,6 +1,6 @@
 [DevFrame Video Overview](https://youtu.be/XWqMvIaoH-s)
 
-## ABS Printed Parts
+## Printed Parts, ABS
 
 (2) DevFrame Box End Clamp A Roll Cage<sup>1</sup>
 
@@ -21,7 +21,7 @@ _Suggested Print Settings_
 2. _0.3mm Layer Height, 2 Perimeters, Solid_
 3. _0.3mm Layer Height, 3 Perimeters, 50% Infill_
 
-## Fasteners
+## Screws, Sheet Metal
 (16) #6 x 1in (25mm) | Box End Clamps
 
 (8) #6 x 3/4in (20mm) | Arm Tube Clamps
