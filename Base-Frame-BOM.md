@@ -26,7 +26,9 @@ _Suggested Print Settings_
 
 (8) #6 x 3/4in (20mm) | Arm Tube Clamps
 
-(4) #4 x 1/2in (12mm) | Landing Gear
+(4) #4 (M3) x 1/2in (12mm) | Landing Gear
+
+## Machine Screw
 
 (8) M3 x 18-20mm  |  Motor Mounts
 
