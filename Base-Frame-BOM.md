@@ -22,11 +22,11 @@ _Suggested Print Settings_
 3. _0.3mm Layer Height, 3 Perimeters, 50% Infill_
 
 ## Screws, Sheet Metal (aka Pan Head and Self Taping)
-(16) #6 x 1in (25mm) | Box End Clamps
+(16) #6 x 1in (M3.5 x 25mm) | Box End Clamps
 
-(8) #6 x 3/4in (20mm) | Arm Tube Clamps
+(8) #6 x 3/4in (M3.5 x 20mm) | Arm Tube Clamps
 
-(4) #4 (M3) x 1/2in (12mm) | Landing Gear
+(4) #4 x 1/2in (M3 x 12mm) | Landing Gear
 
 ## Machine Screw
 
