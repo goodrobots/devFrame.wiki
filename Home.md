@@ -6,7 +6,7 @@ Stop building and start flying sooner.  The devFrame is designed to be a small m
 - Off the shelf carbon fiber tubes
 - Hardware store fasteners such as screws and zip ties
 - Minimize tool requirements
-- No specialist tools
+- No specialist tools to build frame
 - No glue
 - No vendor lock
 
