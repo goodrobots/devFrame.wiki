@@ -1,6 +1,6 @@
 ### Welcome to the DevFrame Wiki!
 
-Stop building and start flying sooner.  The DevFrame is designed to be a small multi-copter frame that minimizes time to build and maximizes successful flights.  The devFrame incorporates the following features:
+Stop building and start flying sooner.  The devFrame is designed to be a small multi-copter frame that minimizes time to build and maximizes successful flights.  The devFrame incorporates the following features:
 - Open Source Hardware (CERN v2.0)
 - 3D printable components
 - Off the shelf carbon fiber tubes
