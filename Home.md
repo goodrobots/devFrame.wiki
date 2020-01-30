@@ -14,9 +14,10 @@ Spend less time building and maintaining so you can spend more time developing a
 
 Specifications
 - Size can scale from 300-500mm
+- X, Stretch X, Hybrid X, H Frame Geometry
 - Supports prop sizes from 5in to 10in
 - Supports up to 2kg flying weight
-- 10mm tube on 60mm spacing for off the shelf accessories
+- 10mm tube on 60mm spacing for off the shelf accessory mounts
 - 15mm and 30mm mounting hole spacing
 
 Currently Supported Companion Computers and Sensors
