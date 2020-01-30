@@ -5,6 +5,8 @@ Spend less time building and maintaining so you can spend more time developing a
 - 3D printable components
 - Off the shelf carbon fiber tubes
 - Hardware store fasteners such as screws and zip ties
+- Standardized mechanical interfaces
+- Dozens of ready to go mounts and adapters
 - Minimize tool requirements
 - No specialist tools to build frame
 - No glue
@@ -15,4 +17,13 @@ Specifications
 - Supports prop sizes from 5in to 10in
 - Supports up to 2kg flying weight
 - 10mm tube on 60mm spacing for off the shelf accessories
+- 15mm and 30mm mounting hole spacing
 
+Currently Supported Companion Computers and Sensors
+- RPi 0/3/4 Mounts and Covers
+- RPi Camera Module Mounts and Covers
+- Benewake TFMini Mount
+- CUAV PXFlow Mount
+- mRo GPS (purple) Mount and Cover
+- Seed Studio ThoneFlow Mount
+- Flight Controllers with 30.5mm x 30.5mm 
