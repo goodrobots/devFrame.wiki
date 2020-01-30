@@ -26,5 +26,5 @@ Currently Supported Companion Computers and Sensors
 - Benewake TFMini Mount
 - CUAV PXFlow Mount
 - mRo GPS (purple) Mount and Cover
-- Seed Studio ThoneFlow Mount
+- Seeed Studio ThoneFlow Mount
 - Flight Controllers with 30.5mm x 30.5mm 
