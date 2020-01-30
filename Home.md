@@ -12,7 +12,7 @@ Spend less time building and maintaining so you can spend more time developing a
 
 Specifications
 - Size can scale from 300-500mm
-- Supports prop sizes from 5in to 9in
+- Supports prop sizes from 5in to 10in
 - Supports up to 2kg flying weight
 - 10mm tube on 60mm spacing for off the shelf accessories
 
